@@ -1,0 +1,79 @@
+/* ==========================================================
+   SPEARHEAD · estilos globales
+   Colores y tipografía tomados de la web de Hornetsecurity:
+   azul noche de fondo, azul "azure" de acento, verde Hornet
+   para destacar y la fuente Bai Jamjuree.
+   Mobile first: primero móvil; a partir de 768px, escritorio.
+   ========================================================== */
+
+:root {
+  --bg: #092231; /* fondo de página */
+  --bg-deep: #091621; /* navegación */
+  --bar: #003952; /* barra superior */
+  --surface: #082c3e; /* campos de formulario */
+  --card: #094462; /* tarjetas y mensajes */
+  --primary: #009fe3; /* botones, enlaces, sección activa */
+  --accent: #cadd37; /* verde Hornet: correcto y foco */
+  --text: #ffffff;
+  --text-on-primary: #091621; /* texto oscuro sobre azul: contraste suficiente */
+  --muted: #abb8c3;
+  --danger: #f78da7;
+
+  --radius-button: 5px;
+  --radius-card: 10px;
+  --shadow-card: 0 0 3px rgb(0 0 0 / 11%), 0 4px 12px rgb(0 0 0 / 13%);
+  --nav-height: 64px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: "Bai Jamjuree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Títulos en mayúsculas, como en la web de Hornetsecurity */
+h1,
+h2 {
+  margin-top: 0;
+  font-weight: 500;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+h2 {
+  font-size: 1.1rem;
+}
+
+a {
+  color: var(--primary);
+}
+
+/* Foco visible para quien navega con teclado */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+}

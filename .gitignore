@@ -1,7 +1,35 @@
+# Dependencias
 node_modules/
-.env
-*.log
+
+# Build del frontend
 dist/
-__pycache__/
-*.pyc
-.venv/
+
+# Variables de entorno (nunca se suben). Las plantillas .env.example sí.
+.env
+.env.*
+!.env.example
+
+# Datos y modelos: nunca se versionan (guía de Ciberseguridad)
+/data/
+*.csv
+*.pkl
+*.joblib
+
+# Claves y credenciales
+*.pem
+*.key
+credentials.json
+
+# Logs y cachés
+*.log
+coverage/
+*.tsbuildinfo
+
+# Editor y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notas personales de estudio (no forman parte de la entrega)
+estudio/

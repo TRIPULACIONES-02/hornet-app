@@ -1,0 +1,19 @@
+{
+  // TypeScript solo COMPRUEBA los tipos (npm run typecheck). No genera archivos:
+  // Node 24 ejecuta los .ts directamente, quitando los tipos al arrancar.
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["index.ts", "app.ts", "src", "test"]
+}
